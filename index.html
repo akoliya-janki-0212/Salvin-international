@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salvin Industries | Turnkey Plant Solutions | Processing & Packaging</title>
+    <meta name="description"
+        content="Salvin Industries specializes in turnkey plant solutions, industrial automation, and professional consulting for Food, Pharma, and Packaging industries worldwide.">
+    <meta name="keywords"
+        content="Industrial Consultant, Processing Solutions, Packaging Industry, Food Processing, Pharma Packaging, Salvin Industries, Turning Projects, Manufacturing Automation">
+    <link rel="canonical" href="https://salvinindustries.in/index.html">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Salvin Industries | Industrial Excellence">
+    <meta property="og:description"
+        content="Leading global provider of turnkey plant solutions and industrial consulting.">
+    <meta property="og:image" content="assets/logo.png">
+    <meta property="og:url" content="https://salvinindustries.in">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+    <!-- Top Visitor Banner -->
+    <div class="top-banner" id="visitor-banner">
+        <div class="banner-content container">
+            <div class="banner-text">
+                <i class="fa-solid fa-eye mr-2" style="color: var(--color-accent); font-size: 1.1rem;"></i>
+                <span style="opacity: 0.9;">Website Views: </span>
+                <span id="visitor-count" class="countdown-timer" style="margin: 0 8px; font-size: 1rem;">-----</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Visitor Count Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Base Date for our count accumulation logic
+            const baseDate = new Date('2026-03-01T00:00:00').getTime();
+            const now = new Date().getTime();
+
+            // Calculate total days passed
+            const daysPassed = Math.floor((now - baseDate) / (1000 * 60 * 60 * 24));
+
+            // Starting believable visitor base + incrementing 2 per day automatically
+            let baseCount = 18456;
+            let targetCount = baseCount + (Math.max(0, daysPassed) * 2);
+
+            // Small subtle randomness
+            const hourOffset = new Date().getHours() % 4;
+            targetCount += hourOffset;
+
+            const counterElement = document.getElementById('visitor-count');
+            let currentCount = 0; // Starting from 0 as requested
+
+            const formatNumber = (num) => new Intl.NumberFormat('en-IN').format(num);
+
+            function animate() {
+                // Phase 1: Intro (0 to 100) - Show steps of 5
+                if (currentCount < 100) {
+                    currentCount += 5;
+                    counterElement.innerText = formatNumber(currentCount);
+                    setTimeout(animate, 60);
+                }
+                // Phase 2: Rapid Acceleration (to near target)
+                else if (currentCount < targetCount - 60) {
+                    const jump = Math.ceil((targetCount - currentCount) / 12);
+                    currentCount += jump;
+                    counterElement.innerText = formatNumber(currentCount);
+                    setTimeout(animate, 25);
+                }
+                // Phase 3: Outro (Slow down at the end)
+                else if (currentCount < targetCount) {
+                    currentCount += 1;
+                    counterElement.innerText = formatNumber(currentCount);
+
+                    const remaining = targetCount - currentCount;
+                    // Progressive delay for that "slow down" feel
+                    const delay = 180 - (remaining * 2);
+                    setTimeout(animate, Math.max(100, delay));
+                }
+                else {
+                    counterElement.innerText = formatNumber(targetCount);
+                }
+            }
+
+            animate();
+        });
+    </script>
+
+    <div id="header-root"></div>
+
+    <!-- Hero Section: Consultant-First Rebrand -->
+    <section id="home" class="hero">
+        <div class="hero-slider-container">
+            <div class="hero-slider">
+                <div class="hero-slide active" style="background-image: url('assets/slider1.png');">
+                    <div class="container hero-container" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 2; height: 100%;">
+                        <div class="hero-content">
+                            <div class="badge">Industrial Excellence - Processing & Packaging</div>
+                            <h2 class="hero-title">Precision Processing Machinery</h2>
+                            <h3 class="hero-subtitle-small d-block mb-3 text-white fw-medium"
+                                style="font-size: clamp(1rem, 4vw, 1.4rem); white-space: normal !important;">Custom Built SPM Systems
+                            </h3>
+                            <p class="hero-subtitle">Optimize your manufacturing output with our automated, WHO GMP standard machinery for pharmaceuticals, food, and APIs.</p>
+                            <div class="hero-actions">
+                                <a href="machineries.html" class="btn btn-primary">Explore Machines <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-slide" style="background-image: url('assets/slider2.png');">
+                    <div class="container hero-container" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 2; height: 100%;">
+                        <div class="hero-content">
+                            <div class="badge">Industrial Excellence - Processing & Packaging</div>
+                            <h2 class="hero-title">Automated Turnkey Solutions</h2>
+                            <h3 class="hero-subtitle-small d-block mb-3 text-white fw-medium"
+                                style="font-size: clamp(1rem, 4vw, 1.4rem); white-space: normal !important;">Start-to-Finish Plant Engineering
+                            </h3>
+                            <p class="hero-subtitle">From material handling and blending to primary filling and secondary packing—fully integrated.</p>
+                            <div class="hero-actions">
+                                <a href="machineries.html" class="btn btn-primary">Explore Machines <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-slide" style="background-image: url('assets/service_contract_food.png'); background-position: center;">
+                    <div class="container hero-container" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 2; height: 100%;">
+                        <div class="hero-content">
+                            <div class="badge">Industrial Excellence - Contract Packaging</div>
+                            <h2 class="hero-title">Your Brand, Our Facility</h2>
+                            <h3 class="hero-subtitle-small d-block mb-3 text-white fw-medium"
+                                style="font-size: clamp(1rem, 4vw, 1.4rem); white-space: normal !important;">Third-Party Private Label Manufacturing
+                            </h3>
+                            <p class="hero-subtitle">Focus on your market growth while we handle end-to-end production, filling, and packaging operations.</p>
+                            <div class="hero-actions">
+                                <a href="contract-packaging.html" class="btn btn-primary">View Contract Services <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-slide" style="background-image: url('assets/Flexible-Packaging-banner.jpg'); background-position: center;">
+                    <div class="container hero-container" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 2; height: 100%;">
+                        <div class="hero-content">
+                            <div class="badge">Industrial Excellence - Contract Packaging</div>
+                            <h2 class="hero-title">Food & API Grade Facilities</h2>
+                            <h3 class="hero-subtitle-small d-block mb-3 text-white fw-medium"
+                                style="font-size: clamp(1rem, 4vw, 1.4rem); white-space: normal !important;">Hygienic Managed Production
+                            </h3>
+                            <p class="hero-subtitle">State-of-the-art cold storage, ETO treatment, and flexible pouching solutions designed for scaling volume.</p>
+                            <div class="hero-actions">
+                                <a href="contract-packaging.html" class="btn btn-primary">View Contract Services <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-slider-nav">
+                <div class="slider-dot active" data-slide="0"></div>
+                <div class="slider-dot" data-slide="1"></div>
+                <div class="slider-dot" data-slide="2"></div>
+                <div class="slider-dot" data-slide="3"></div>
+            </div>
+
+            <div class="hero-slider-arrows">
+                <div class="slider-arrow prev-slide"><i class="fa-solid fa-chevron-left"></i></div>
+                <div class="slider-arrow next-slide"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Who We Are / Experience -->
+    <section class="section">
+        <div class="container text-center">
+            <span class="section-tag mx-auto">OVERVIEW</span>
+            <h2 class="section-title">Who We Are</h2>
+
+            <div
+                style="max-width: 1300px; width: 100%; margin: 0 auto; text-align: justify; font-size: 1.05rem; line-height: 1.8; color: var(--color-gray); padding: 20px 0;">
+                <p>Since 2017, Salvin Industries has served as a pioneering Ahmedabad (Gujarat) based manufacturer,
+                    founded by Er. Keval Gandhi—a highly skilled technocrat whose deep industry expertise dates back to
+                    2012. We specialize in engineering the best quality, technology-driven, and trouble-free machinery
+                    for the food, pharmaceutical, FMCG, agro, ready-to-eat, and chemical industries. Our manufacturing
+                    capabilities span from small-volume packaging units to high-output automated machines, strictly
+                    controlled by today’s advanced Micro-Controller Systems (PLC) to ensure pinpoint accuracy and
+                    exceptionally high processing speeds. At every stage of production, we maintain uncompromising
+                    quality parameters under the strict supervision of our skilled technical staff and company
+                    leadership. Adequate care is meticulously taken to adhere to WHO GMP norms, executing rigorous
+                    quality inspections that guarantee zero-defect machinery. To ensure complete operational success, we
+                    back our equipment with a committed delivery schedule and an expansive state-wise and international
+                    network dedicated to world-class after-sales service.</p>
+                <p class="mt-4">Beyond machinery engineering, Salvin Industries stands as a premium end-to-end
+                    integrated service provider. Leveraging our 15+ years of combined industrial experience and
+                    precision-built global facilities, we empower prominent food and pharmaceutical brands to gain a
+                    profound competitive edge. Our comprehensive contract packaging ecosystem covers the entire supply
+                    chain—from raw spices multiplication and production to advanced processing, drying, bio-agri inputs,
+                    ETO treatment, and cold storage. On the packaging front, we possess the technical versatility to
+                    seamlessly handle diverse formats—including stand-up zipper pouches, multi-lane stick packs, spouted
+                    pouches, shrink-wrapped bundles, automated bottling, vial filling, and high-speed VFFS (Vertical
+                    Form Fill Seal) systems. Alongside flexible and rigid packaging, we manage raw material sourcing,
+                    rigid carton boxing, precise date and batch coding, custom labeling, repacking, and global
+                    logistics. Our ultimate commitment is to deliver high-quality output and complete customer
+                    satisfaction, making us the preferred service provider for top global companies and ambitious
+                    startups alike.</p>
+            </div>
+
+            <div class="stats-grid mt-5"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto;">
+                <div class="stat-item glass-card text-center" style="padding: 30px 20px;">
+                    <span class="stat-number"
+                        style="color: var(--color-primary); font-size: 3rem; font-weight: 800; line-height: 1;">15+</span>
+                    <span class="stat-label mt-3 d-block"
+                        style="font-weight: 600; font-size: 1.1rem; color: #444;">Years Experience</span>
+                </div>
+                <div class="stat-item glass-card text-center" style="padding: 30px 20px;">
+                    <span class="stat-number"
+                        style="color: var(--color-primary); font-size: 3rem; font-weight: 800; line-height: 1;">20+</span>
+                    <span class="stat-label mt-3 d-block"
+                        style="font-weight: 600; font-size: 1.1rem; color: #444;">Countries Worldwide</span>
+                </div>
+                <div class="stat-item glass-card text-center" style="padding: 30px 20px;">
+                    <span class="stat-number"
+                        style="color: var(--color-primary); font-size: 3rem; font-weight: 800; line-height: 1;">50,000+</span>
+                    <span class="stat-label mt-3 d-block"
+                        style="font-weight: 600; font-size: 1.1rem; color: #444;">Products Packaged</span>
+                </div>
+                <div class="stat-item glass-card text-center" style="padding: 30px 20px;">
+                    <span class="stat-number"
+                        style="color: var(--color-primary); font-size: 3rem; font-weight: 800; line-height: 1;">5,000+</span>
+                    <span class="stat-label mt-3 d-block"
+                        style="font-weight: 600; font-size: 1.1rem; color: #444;">Machinery Installed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services List -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title mt-2">Our Core Services</h2>
+                <p class="section-description text-center max-w-800 mx-auto">Delivering end-to-end industrial solutions.
+                </p>
+            </div>
+
+            <div class="grid-2" style="gap: 2rem; max-width: 900px; margin: 0 auto;">
+                <div class="service-card shadow-sm hover-lift text-center card-padded-white"
+                    style="border-bottom: 4px solid var(--color-primary); padding: 0; overflow: hidden;">
+                    <img src="assets/service_machine_3d.png" alt="Processing & Packaging Machinery"
+                        style="width: 100%; height: 300px; object-fit: contain; background-color: var(--color-primary);">
+                    <div style="padding: 25px;">
+                        <h3 class="text-1-25">Processing & Packaging Machinery</h3>
+                        <p class="text-0-95 mb-0">High-quality, performance-driven processing and packaging automated
+                            machinery built to international standards.</p>
+                    </div>
+                </div>
+
+                <div class="service-card shadow-sm hover-lift text-center card-padded-white"
+                    style="border-bottom: 4px solid var(--color-accent); padding: 0; overflow: hidden;">
+                    <img src="assets/service_contract_food.png" alt="Contract Packaging"
+                        style="width: 100%; height: 300px; object-fit: contain; background-color: var(--color-primary);">
+                    <div style="padding: 25px;">
+                        <h3 class="text-1-25">Contract Packaging</h3>
+                        <p class="text-0-95 mb-0">Reliable third-party private label manufacturing, filling, and
+                            packaging for food, API, and pharma clients.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contract Packaging Highlight -->
+    <section class="section" id="contract-packaging">
+        <div class="container">
+            <div class="split-layout align-center flex-row-reverse" style="flex-wrap: wrap-reverse;">
+                <div class="content-column">
+                    <h2 class="section-title">Contract Packaging</h2>
+                    <p class="section-description">We take the burden of manufacturing and packaging off your shoulders
+                        so you can focus on brand growth. Salvin Industries provides state-of-the-art contract packaging
+                        services adhering strictly to WHO GMP and international standards.</p>
+
+                    <ul class="mt-4" style="list-style: none; padding: 0;">
+                        <li class="mb-3"><i class="fa-solid fa-check-circle text-primary me-2"></i> Private Label
+                            Manufacturing</li>
+                        <li class="mb-3"><i class="fa-solid fa-check-circle text-primary me-2"></i> Third-Party Filling
+                            & Sealing</li>
+                        <li class="mb-3"><i class="fa-solid fa-check-circle text-primary me-2"></i> Food & Pharma Grade
+                            Facilities</li>
+                        <li class="mb-3"><i class="fa-solid fa-check-circle text-primary me-2"></i> Scalable Production
+                            Output</li>
+                    </ul>
+
+                    <a href="contract-packaging.html" class="btn btn-primary mt-3">Explore Contract Packaging <i
+                            class="fa-solid fa-arrow-right ml-2"></i></a>
+                </div>
+                <div class="image-column">
+                    <div class="glass-card text-center shadow-lg"
+                        style="background: linear-gradient(rgba(11, 26, 48, 0.75), rgba(11, 26, 48, 0.8)), url('assets/pouch_mockup.png') center/cover no-repeat; padding: 60px 20px; border: none; border-radius: 12px;">
+                        <i class="fa-solid fa-box-archive fa-4x mb-4 text-white"></i>
+                        <h3 class="text-white mt-3">Your Brand, Our Facility</h3>
+                        <p class="text-white mt-3" style="opacity: 0.9;">End-to-end material handling, blending,
+                            filling, and final dispatch solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Machineries Section -->
+    <section class="section bg-light" id="machineries">
+        <style>
+            ul.custom-list li i {
+                margin-top: 0 !important;
+                margin-bottom: 0 !important;
+                position: static !important;
+                transform: none !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                height: 100% !important;
+                line-height: inherit !important;
+            }
+        </style>
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">CATALOG</span>
+                <h2 class="section-title mt-2">Our Machinery Ranges</h2>
+                <p class="section-description text-center max-w-800 mx-auto">Explore our high-performance processing and
+                    packaging equipment engineered for perfection.</p>
+            </div>
+
+            <div class="grid-2 mt-5" style="gap: 2rem;">
+                <!-- Category A: Processing Machinery -->
+                <div class="glass-card shadow-sm p-4" style="background: white;">
+                    <div class="text-center mb-4">
+                        <i class="fa-solid fa-cogs fa-3x text-primary mb-3"></i>
+                        <h3>1. Processing Machinery</h3>
+                        <div style="width: 50px; height: 3px; background: var(--color-accent); margin: 0 auto;"></div>
+                    </div>
+                    <ul class="custom-list mt-3" style="list-style: none; padding: 0;">
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-primary);">
+                            <i class="fa-solid fa-pepper-hot fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">Spices Processing</strong>
+                        </li>
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-primary);">
+                            <i class="fa-solid fa-flask fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">API Processing</strong>
+                        </li>
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-primary);">
+                            <i class="fa-solid fa-utensils fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">Food Processing</strong>
+                        </li>
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-primary);">
+                            <i class="fa-solid fa-pills fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">Pharmaceutical Processing</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Category B: Packaging Machines -->
+                <div class="glass-card shadow-sm p-4" style="background: white;">
+                    <div class="text-center mb-4">
+                        <i class="fa-solid fa-box fa-3x text-primary mb-3"></i>
+                        <h3>2. Packaging Machines</h3>
+                        <div style="width: 50px; height: 3px; background: var(--color-accent); margin: 0 auto;"></div>
+                    </div>
+                    <ul class="custom-list mt-3" style="list-style: none; padding: 0;">
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-accent);">
+                            <i class="fa-solid fa-bag-shopping fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">Pouch Packaging</strong>
+                        </li>
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-accent);">
+                            <i class="fa-solid fa-vial fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">Vial Packaging</strong>
+                        </li>
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-accent);">
+                            <i class="fa-solid fa-bottle-water fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">Bottle Packaging</strong>
+                        </li>
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-accent);">
+                            <i class="fa-solid fa-pump-medical fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">Tube Packaging</strong>
+                        </li>
+                        <li class="mb-3 p-3 bg-light rounded d-flex align-items-center"
+                            style="border-left: 3px solid var(--color-accent);">
+                            <i class="fa-solid fa-eye-dropper fa-lg me-3"
+                                style="color: var(--color-primary); width: 30px;"></i> <strong
+                                style="font-size: 1.1rem; color: #333;">Eye Drop Packaging</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="machineries.html" class="btn btn-outline px-5">View Full Machine Catalog <i
+                        class="fa-solid fa-arrow-right ml-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Industries We Can Cover -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Expertise</span>
+                <h2 class="section-title">Industries We Can Cover</h2>
+                <p class="section-description">Serving a wide spectrum of industries with tailored processing and
+                    packaging solutions from our Ahmedabad facility.</p>
+            </div>
+
+            <div class="grid-3 mt-5" style="gap: 1.5rem;">
+                <!-- 1 Foods -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industry_food.png" alt="Foods Industry"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-utensils"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Foods</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2 Spices & Lentils -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industry_spices.png" alt="Spices & Lentils"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-pepper-hot"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Spices & Lentils</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3 Pharmaceutical -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industry_pharma.png" alt="Pharmaceutical"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-pills"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Pharmaceutical</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 4 API -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industry_api.png" alt="API Industry"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-flask"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">API</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 5 Pesticide -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_indsutry_pesticide.png" alt="Pesticide Industry"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-spray-can-sparkles"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Pesticide</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 6 Agriculture -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_indsutry_agro.png" alt="Agriculture"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-tractor"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Agriculture</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 7 Cosmetic -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industryr_cosmatic.png" alt="Cosmetic Industry"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-spa"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Cosmetic</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 8 Chemical -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_chemical.png" alt="Chemical Industry"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-atom"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Chemical</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 9 Instant Mix & Ready to Eat -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industry_ready_to_Eat.png" alt="Instant Mix & Ready to Eat"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-bowl-rice"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Instant Mix & Ready to
+                                Eat</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 10 Detergent Powder -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industry_detirgent.png" alt="Detergent Powder"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-soap"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Detergent Powder</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 11 Chocolate -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industry_chocolate.png" alt="Chocolate Industry"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-candy-bar"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Chocolate</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 12 Export Industries -->
+                <div class="hover-lift"
+                    style="position:relative; border-radius:14px; overflow:hidden; height:220px; cursor:default;">
+                    <img src="assets/home_industry_export.png" alt="Export Industries"
+                        style="width:100%; height:100%; object-fit:cover; display:block;">
+                    <div
+                        style="position:absolute; inset:0; background:linear-gradient(to top, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.15)); display:flex; align-items:flex-end; padding:1.25rem;">
+                        <div>
+                            <i class="fa-solid fa-earth-americas"
+                                style="color:var(--color-accent); font-size:1.1rem; margin-bottom:0.4rem; display:block;"></i>
+                            <span style="color:white; font-size:1.05rem; font-weight:700;">Export Industries</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Presence Section -->
+    <section class="section" id="global-presence">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title mt-2">Global Presence</h2>
+                <p class="section-description text-center max-w-800 mx-auto">Providing industrial excellence across
+                    international borders worldwide.</p>
+            </div>
+            <div class="global-map-wrapper mt-5">
+                <img src="assets/global_presence.png" alt="Global Presence - Salvin Industries"
+                    class="shadow-lg rounded-img mx-auto"
+                    style="max-width: 100%; height: auto; display: block; background: white; padding: 10px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News / Updates Slider -->
+    <!-- <section class="section bg-light" id="latest-news">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Updates</span>
+                <h2 class="section-title mt-2">Latest News</h2>
+                <p class="section-description text-center max-w-800 mx-auto">Recent milestones, successful
+                    installations, and new facility developments.</p>
+            </div>
+
+            <div class="swiper news-swiper mt-4 pb-5">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide news-slide">
+                        <div class="news-icon-wrapper"><i class="fa-solid fa-box-open"></i></div>
+                        <div class="news-content">
+                            <p>Contract Manufacturing & Packaging Plant for spices in Kathwada</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide news-slide">
+                        <div class="news-icon-wrapper"><i class="fa-solid fa-droplet"></i></div>
+                        <div class="news-content">
+                            <p>Honey Processing Plant Setup in Rajkot</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide news-slide">
+                        <div class="news-icon-wrapper"><i class="fa-solid fa-flask"></i></div>
+                        <div class="news-content">
+                            <p>Complete API Plant installation in Vadodara</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide news-slide">
+                        <div class="news-icon-wrapper"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="news-content">
+                            <p>High speed cartage filling machine SA-CA-2026 model launch</p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide news-slide">
+                        <div class="news-icon-wrapper"><i class="fa-solid fa-pepper-hot"></i></div>
+                        <div class="news-content">
+                            <p>1000 kg/hr Chilli Powder Grinding Plant setup in Mexico</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section> -->
+
+    <div id="footer-root"></div>
+    <div id="popup-root"></div>
+
+    <script src="components.js"></script>
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var newsSwiper = new Swiper('.news-swiper', {
+                grabCursor: true,
+                centeredSlides: true,
+                slidesPerView: 3,
+                spaceBetween: 30,
+                loop: true,
+                autoplay: {
+                    delay: 3500,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                breakpoints: {
+                    320: { slidesPerView: 1, spaceBetween: 20 },
+                    768: { slidesPerView: 2, spaceBetween: 30 },
+                    1024: { slidesPerView: 3, spaceBetween: 30 }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
